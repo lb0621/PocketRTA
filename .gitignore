@@ -1,0 +1,16 @@
+# Gradle / Android build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+dist/
+
+# Release signing material — never commit
+keystore/
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
