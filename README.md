@@ -16,6 +16,7 @@
 - 下载方式：扫描下方二维码，通过百度网盘下载 `PocketRTA-1.0.apk`
 - 快速安装：`adb install -r release/PocketRTA-1.0.apk`，或把 APK 传到手机点击安装；鸿蒙 5 及以上用户请看 [下载与安装（安卓与鸿蒙）](#下载与安装安卓与鸿蒙)
 - 发布说明：[release/RELEASE_NOTES-1.0.md](release/RELEASE_NOTES-1.0.md)
+- GitHub 仓库：<https://github.com/lb0621/PocketRTA> · 版本发布：[Releases v1.0](https://github.com/lb0621/PocketRTA/releases/tag/v1.0)
 
 <p align="center">
   <img src="docs/qrcode.png" width="190" alt="扫码下载 PocketRTA-1.0.apk（百度网盘）"><br>
